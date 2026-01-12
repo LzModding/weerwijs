@@ -1,0 +1,73 @@
+PROEVE (STUDENTVERSIE)
+Proeve: WeerWijs – weeradvies voor onderweg (2,5 uur)
+Contextverhaal
+
+Je loopt stage bij Talland Weather Lab, een klein intern team dat tools bouwt voor studenten en docenten. Veel mensen komen op de fiets of met OV en willen snel weten:
+
+Hoe wordt het weer vandaag / morgen?
+
+Moet ik een jas aan?
+
+Grote kans op regen?
+
+Wat is de “beste” tijd om te vertrekken?
+
+Jij bouwt een command-line tool die voor een plaats (bijv. Amsterdam) het weer ophaalt en een kort advies geeft.
+
+Doel
+
+Maak een Python-programma dat:
+
+De gebruiker een plaats laat kiezen (standaard: Amsterdam).
+
+De actuele weersituatie + verwachting voor de komende uren toont.
+
+Een simpel advies geeft (jas/regen/comfort).
+
+Resultaten opslaat als JSON (zodat een collega later kan analyseren).
+
+Functionele eisen (MVP)
+
+Je app heet WeerWijs en draait met python app.py.
+
+Invoer
+
+Vraag om een plaatsnaam (default: Amsterdam).
+
+Vraag om hoeveel uur vooruit (default: 6, minimaal 1, maximaal 24).
+
+Data ophalen (API)
+
+Gebruik Open-Meteo (gratis, geen API-key nodig).
+
+Workflow:
+
+Zet plaatsnaam om naar latitude/longitude via geocoding endpoint.
+
+Haal forecast op met o.a. temperatuur, neerslagkans of neerslag, wind.
+
+Tip: Werk met requests of urllib.request.
+
+Output (console)
+
+Toon:
+
+Plaats, datum/tijd “nu”
+
+Huidige temperatuur
+
+Een tabelletje van komende uren (tijd + temp + regen kans/regen + wind)
+
+Een adviesregel, bijv.:
+
+“Neem regenjas mee (kans op regen > 50%).”
+
+“Koud: neem een warme jas (temp < 5°C).”
+
+“Windy: extra opletten (wind > 35 km/h).”
+
+“Prima fietsweer.”
+
+Opslag
+
+Sla het resultaat op als JSON in output/weer_<plaats>_<datum>.json.

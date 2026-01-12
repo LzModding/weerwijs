@@ -1,0 +1,39 @@
+{
+  "current": {
+    "time": "2026-01-12T13:30",
+    "interval": 900,
+    "temperature_2m": 4.8
+  },
+  "hours": [
+    {
+      "time": "00:00",
+      "temp": -0.2,
+      "precip_prob": 69,
+      "wind": 29.5
+    },
+    {
+      "time": "01:00",
+      "temp": 0.5,
+      "precip_prob": 98,
+      "wind": 33.1
+    },
+    {
+      "time": "02:00",
+      "temp": 0.7,
+      "precip_prob": 100,
+      "wind": 31.7
+    },
+    {
+      "time": "03:00",
+      "temp": 0.8,
+      "precip_prob": 100,
+      "wind": 29.9
+    },
+    {
+      "time": "04:00",
+      "temp": 1.2,
+      "precip_prob": 100,
+      "wind": 29.9
+    }
+  ]
+}
